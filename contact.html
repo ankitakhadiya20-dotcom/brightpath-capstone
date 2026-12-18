@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightPath Digital | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="brand">BrightPath <span>Digital</span></a>
+            <button type="button" id="menuBtn" class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="mainNav" class="nav-links" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Have a website idea or question? Send us a message using the validated inquiry form below.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container contact-grid">
+            <div class="card">
+                <h2>Studio Information <span class="service-tag">Demo Info</span></h2>
+                <p><em>Note: The details below are sample demo contact details for display purposes only.</em></p>
+                <p><strong>Demo Email:</strong> contact@brightpathdigital.example.com</p>
+                <p><strong>Demo Phone:</strong> +91 98765 43210</p>
+                <p><strong>Demo Office:</strong> Ring Road, Surat, Gujarat, India</p>
+                <p><strong>Hours:</strong> Monday &ndash; Saturday, 9:30 AM &ndash; 6:30 PM</p>
+            </div>
+
+            <div class="card">
+                <h2>Send a Message</h2>
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="contactName">Your Name</label>
+                        <input type="text" id="contactName" placeholder="Enter your full name">
+                        <small class="error-text" id="contactNameError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" placeholder="you@example.com">
+                        <small class="error-text" id="contactEmailError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactService">Interested Service</label>
+                        <select id="contactService">
+                            <option value="Multi-Page Website Build">Multi-Page Website Build</option>
+                            <option value="Portfolio &amp; Business UI">Portfolio &amp; Business UI</option>
+                            <option value="Custom Web Utilities">Custom Web Utilities</option>
+                            <option value="Responsive Audit &amp; Hosting">Responsive Audit &amp; Hosting</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Project Details</label>
+                        <textarea id="contactMessage" rows="4" placeholder="Describe your website goals..."></textarea>
+                        <small class="error-text" id="contactMessageError"></small>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Send Inquiry</button>
+                </form>
+
+                <div id="contactSuccess" class="form-success" hidden></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <p>&copy; 2026 BrightPath Digital &bull; Capstone Multi-Page Website (Day 25)</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

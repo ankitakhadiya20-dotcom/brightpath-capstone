@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="320" viewBox="0 0 460 320" role="img" aria-label="Modern Web Studio Design Illustration">
+  <rect width="460" height="320" rx="16" fill="#eaf2f8"/>
+  <rect x="30" y="30" width="400" height="260" rx="12" fill="#ffffff" stroke="#aed6f1" stroke-width="2"/>
+  <rect x="30" y="30" width="400" height="38" rx="12" fill="#154360"/>
+  <circle cx="54" cy="49" r="6" fill="#ec7063"/>
+  <circle cx="74" cy="49" r="6" fill="#f5b041"/>
+  <circle cx="94" cy="49" r="6" fill="#52be80"/>
+  <rect x="52" y="88" width="170" height="18" rx="4" fill="#1b4f72"/>
+  <rect x="52" y="116" width="210" height="10" rx="4" fill="#d5dbdb"/>
+  <rect x="52" y="134" width="185" height="10" rx="4" fill="#d5dbdb"/>
+  <rect x="52" y="160" width="104" height="32" rx="6" fill="#28b463"/>
+  <rect x="284" y="88" width="124" height="104" rx="10" fill="#d6eaf8"/>
+  <path d="M312 162l22-28 20 18 22-30 14 40z" fill="#1f618d"/>
+  <circle cx="326" cy="116" r="10" fill="#f5b041"/>
+  <rect x="52" y="212" width="110" height="58" rx="8" fill="#f4f8fb" stroke="#d6eaf8"/>
+  <rect x="176" y="212" width="110" height="58" rx="8" fill="#f4f8fb" stroke="#d6eaf8"/>
+  <rect x="300" y="212" width="108" height="58" rx="8" fill="#f4f8fb" stroke="#d6eaf8"/>
+</svg>
